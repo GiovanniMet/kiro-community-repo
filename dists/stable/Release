@@ -1,24 +1,24 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Fri, 11 Dec 2026 22:40:16 +0000
+Date: Wed, 16 Dec 2026 08:15:27 +0000
 Description: Community-maintained package repository for Kiro IDE on Linux
 Label: Kiro Community Repository
 Origin: Kiro Community Repository
 Suite: stable
 MD5Sum:
- 2917bfd58ff6ba72a0d28f2696809f00              249 Release
- b6bd5213658298def049d75e53dacc9e             1650 main/binary-amd64/Packages
- bc31f108159c13918e49aec5f1a7a1be              860 main/binary-amd64/Packages.gz
+ f05a1692d5622b13ceab02c6ff3ae91e              249 Release
+ 69a2bfe8c798b0634789cdbf28f47b3b             1650 main/binary-amd64/Packages
+ f006509c8873c750051c6f560577040a              861 main/binary-amd64/Packages.gz
 SHA1:
- 02efa546e353dde1ddd4dd5355e99f4ee4e1ee97              249 Release
- 1d347eeb5bf323106b2054204aaebadd8be160bc             1650 main/binary-amd64/Packages
- 2bce5c31833237515c487837410e8d2f8b0ef53c              860 main/binary-amd64/Packages.gz
+ 1e438a73c995a12f4f75c03761080ec1fe6febce              249 Release
+ 3bee26b6a41b76012c19ce54e6213258daf2cac0             1650 main/binary-amd64/Packages
+ 4dfe9d9ca41b45d847e5a3a8324fc10dad4cf9f8              861 main/binary-amd64/Packages.gz
 SHA256:
- 228b580b207379aff373ae5d58d1fc042b1a3b40a91cee3e2c35789b7916d173              249 Release
- c8c65c08742b287cab62a8fd101ee3982b9c107d1c0b77753b7ae177124e7623             1650 main/binary-amd64/Packages
- 61074e4c5143cb97d7a8ba441fc2ba507601e0b1af59088dbb56cd985f76ac75              860 main/binary-amd64/Packages.gz
+ 2ebf196f06d6ca52047a1581d13c84b9e20f95923551caf4504d9685b8e11148              249 Release
+ 17a7f9bab673265c5ed71bc64c2d55cbc9d54578231b68f4475facddaa838ce0             1650 main/binary-amd64/Packages
+ b6a08ac50614c6c2643cf322ddb24f72083f837b5c1f179c8aed9c33576dea7b              861 main/binary-amd64/Packages.gz
 SHA512:
- cbe20a762885f3362aef8fa9c467f91c12c902189c24f6369681c07458a58dd2ff9029530f52502e219e832f2625a98b813f88febfead413e1bec4a8802a1a66              249 Release
- c9a740f0cd4c63404b4e3612c3b40039dde5d7f29b95c283c9ff8ce1263d5e4fdddcbb139d9eb1a2c4cd162ccd3f778fa091771aa1013cecfb864ed01e397ae7             1650 main/binary-amd64/Packages
- d72e53acab3cc795dfb2c9193e7b53e729a1240903c78cc4d828aea604371059a62cc813a4c1b036cbfe14dd70a5591f621517fdb0874f2bddbfa1dcfd095cb1              860 main/binary-amd64/Packages.gz
+ 9605d23f273c51dfec98a6aecb73dd939aa4b2ce45d2547a78ecdce80d974cffc1b41a9ff7d33df3542725a522e397184faa32e61e162bab219571b1b765ee37              249 Release
+ 2dddb85dcf48df3f8d99e00ed5c9dec83650c627614b84197f262a850596385699ca6106fc84c5e7aee753950f9237e0a4f36d459692db67711b896efcd86a2e             1650 main/binary-amd64/Packages
+ 48d3929fad74647f67090caf265f6e2e49150d34f530faff414c6acee66716b738c3473476da2e684584b0ef1157978d9e473efcb08069b2bab10d16ae78b546              861 main/binary-amd64/Packages.gz

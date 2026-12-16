@@ -1,18 +1,18 @@
 Package: kiro
-Version: 1.7.25-1797018215
+Version: 1.7.43-1797368121
 Architecture: amd64
 Maintainer: kiro.dev <kiro-support@amazon.com>
-Installed-Size: 1050317
+Installed-Size: 1050569
 Depends: ca-certificates, libasound2 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3), libatk1.0-0 (>= 2.11.90), libatspi2.0-0 (>= 2.9.90), libc6 (>= 2.15), libc6 (>= 2.16), libc6 (>= 2.17), libc6 (>= 2.2.5), libc6 (>= 2.25), libc6 (>= 2.28), libc6 (>= 2.4), libcairo2 (>= 1.14.0), libcups2 (>= 1.7.0), libcurl3-gnutls | libcurl3-nss | libcurl4 | libcurl3, libdbus-1-3 (>= 1.9.14), libexpat1 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2), libglib2.0-0 (>= 2.12.0), libglib2.0-0 (>= 2.39.4), libgtk-3-0 (>= 3.9.10), libgtk-3-0 (>= 3.9.10) | libgtk-4-1, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.30), libnss3 (>= 3.26), libpango-1.0-0 (>= 1.14.0), libudev1 (>= 183), libx11-6, libx11-6 (>= 2:1.4.99.1), libxcb1 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxkbcommon0 (>= 0.5.0), libxkbfile1 (>= 1:1.1.0), libxrandr2, xdg-utils (>= 1.0.2)
 Recommends: libvulkan1, bubblewrap, socat
 Conflicts: kiro-kiro
 Replaces: kiro-kiro
 Provides: kiro-kiro
-Filename: pool/main/k/kiro/kiro-ide-1.7.25-stable-linux-x64.deb
-Size: 346644452
-MD5sum: 733decadd876a79be7d03810e1bcbd37
-SHA1: a6b6a03d3c9429f37916317c6aa6fc7a6f6fe91d
-SHA256: e44bbeed461fde456da2182c244072c527f52e6a27b99be3281fdd30f10327e8
+Filename: pool/main/k/kiro/kiro-ide-1.7.43-stable-linux-x64.deb
+Size: 346849852
+MD5sum: 2ed4c353d389ef62fb1dfaebf4b96c9a
+SHA1: c048f2b8c0a4faecae0de0d15b378da1024ad413
+SHA256: e9594d21312f457f44fe6b3cb6fbfa0a510b7de09fdcbf7e868db75fc1d7d755
 Section: devel
 Priority: optional
 Homepage: https://kiro.dev/
