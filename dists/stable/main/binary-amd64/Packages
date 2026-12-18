@@ -1,5 +1,5 @@
 Package: kiro
-Version: 1.7.54-1797544834
+Version: 1.7.61-1797618748
 Architecture: amd64
 Maintainer: kiro.dev <kiro-support@amazon.com>
 Installed-Size: 917564
@@ -8,11 +8,11 @@ Recommends: libvulkan1, bubblewrap, socat
 Conflicts: kiro-kiro
 Replaces: kiro-kiro
 Provides: kiro-kiro
-Filename: pool/main/k/kiro/kiro-ide-1.7.54-stable-linux-x64.deb
-Size: 214977764
-MD5sum: 96391b41d3543dd84de37a67a42a2d36
-SHA1: 18e28a842fe154d6c0072d2a52646d7862949165
-SHA256: 31bd2ec1bd4ba87013ad66283a2b84daf9c2c20b14f1dc86008f77f397686743
+Filename: pool/main/k/kiro/kiro-ide-1.7.61-stable-linux-x64.deb
+Size: 214974052
+MD5sum: 5be7117c0d2820ef3363e59cb7c9d2ed
+SHA1: 7a898172347016cb988acd9348f60aac8cdb4f98
+SHA256: d227599c032a16c911ac6f4a8a159e63c602a4bc75e57d9aa7f463759c10042b
 Section: devel
 Priority: optional
 Homepage: https://kiro.dev/
